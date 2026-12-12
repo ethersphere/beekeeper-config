@@ -162,7 +162,7 @@ checks:
       content-size: 50000000
       postage-ttl: 336h
       postage-depth: 22
-      postage-label: test-label
+      postage-label: load-check
       duration: 12h
       uploader-count: 2
       downloader-count: 0
@@ -181,9 +181,11 @@ checks:
       content-size: 50000000
       file-sizes: [5000000, 10000000, 20000000, 50000000] # 5mb, 10mb, 20mb, 50mb
       r-levels: [0, 1, 2, 3, 4] # NONE, MEDIUM, STRONG, INSANE, PARANOID
-      postage-ttl: 336h
+      postage-ttl: 72h
       postage-depth: 22
-      postage-label: test-label
+      postage-label: smoke-check
       duration: 12h
+      max-committed-depth: 3
+      committed-depth-check-wait: 5m
     timeout: 13h
     type: smoke
